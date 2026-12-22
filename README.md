@@ -21,7 +21,7 @@ eso. Toda versión nueva debe cumplir:
   sin una ganancia clara para Alfredo.
 - Iconos y fondos optimizados, paquetes pequeños.
 
-## Paquetes (versión 1.0.3)
+## Paquetes (versión 1.0.4)
 
 - `valba-os` — metapaquete completo
 - `valba-escritorio` — barra de inicio bonita, menú conceptual, paneles
@@ -120,5 +120,5 @@ VALBA OS se caracteriza por ser ligera.
 4. Tu PC la recibe sola con el Centro de actualizaciones VALBA OS.
 
 No basta pegar un archivo suelto: sin firma e índice, apt lo rechaza
-por seguridad. La versión 1.0.3 incluye Valba Store, figuritas
+por seguridad. La versión 1.0.4 incluye Valba Store, figuritas
 transparentes y barra delgada de 40 px.
