@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Valba Store — VALBA OS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Valba Store, la tienda de aplicaciones de VALBA OS, la distro ligera de Alfredo.">
+<style>
+body{font-family:'Noto Sans',sans-serif;background:linear-gradient(#f4f8fc,#e8f0f8);color:#1b2733;margin:0;padding:32px 18px}
+.wrap{max-width:980px;margin:auto}
+h1{color:#123a5c;font-size:38px;margin:0}.sub{color:#5b6b7c}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin:24px 0}
+.card{background:#fff;border:1px solid #dde6f0;border-radius:18px;padding:18px;box-shadow:0 4px 14px rgba(18,58,92,.08)}
+.art{height:90px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:42px;color:#fff;margin-bottom:12px}
+.card h3{margin:0 0 4px}.card p{color:#5b6b7c;font-size:13px;margin:0}
+code{background:#eaf2fb;padding:2px 6px;border-radius:6px}
+pre{background:#123a5c;color:#eaf2fb;padding:16px;border-radius:12px;overflow:auto}
+a{color:#0f6cbd}
+</style></head><body><div class="wrap">
+<h1>🛍️ Valba Store</h1>
+<p class="sub">La tienda de aplicaciones de <b>VALBA OS</b>, la distro ligera de Alfredo.
+Este es su almacenamiento de aplicaciones: aquí viven los paquetes VALBA firmados.</p>
+<div class="grid">
+<div class="card"><div class="art" style="background:#7c3aed">🔊</div><h3>Valba Sound</h3><p>Volumen, ecualizador y patchbay de nodos.</p><p><code>valba-sound</code></p></div>
+<div class="card"><div class="art" style="background:#334155">📷</div><h3>Valba Captura</h3><p>Selecciona, dibuja, copia o guarda.</p><p><code>valba-captura</code></p></div>
+<div class="card"><div class="art" style="background:#0f6cbd">🛍️</div><h3>Valba Store</h3><p>Tienda visual con Mis aplicaciones y Flatpak.</p><p><code>valba-store</code></p></div>
+<div class="card"><div class="art" style="background:#16a34a">🖼️</div><h3>Fondos VALBA OS</h3><p>20 fondos VALBA y Valdorian.</p><p><code>valba-fondos</code></p></div>
+<div class="card"><div class="art" style="background:#0369a1">📶</div><h3>Wi-Fi VALBA OS</h3><p>Panel claro para tus redes.</p><p><code>valba-wifi</code></p></div>
+<div class="card"><div class="art" style="background:#475569">⚙️</div><h3>Configuración</h3><p>Todo tu sistema, ordenado.</p><p><code>valba-configuracion</code></p></div>
+<div class="card"><div class="art" style="background:#123a5c">★</div><h3>Escritorio VALBA</h3><p>Barra, menú y paneles conceptuales.</p><p><code>valba-escritorio</code></p></div>
+<div class="card"><div class="art" style="background:#a21caf">🎮</div><h3>Star of Valdorian</h3><p>Próximamente en Valba Store.</p></div>
+</div>
+<h2>Conectar una PC VALBA OS</h2>
+<pre>sudo install -m 644 valba-os-key.gpg /usr/share/keyrings/valba-os.gpg
+echo "deb [signed-by=/usr/share/keyrings/valba-os.gpg] https://redmitrabajo08.github.io/valba-os stable main" | sudo tee /etc/apt/sources.list.d/valba-os.list
+sudo apt update
+sudo apt install valba-os</pre>
+<p>Llave pública: <a href="valba-os-key.asc">valba-os-key.asc</a> ·
+Paquetes: <a href="pool/main/">pool/main</a></p>
+<p class="sub">VALBA OS siempre ligera: sin programas pesados, animaciones suaves
+que no consumen en reposo.</p>
+</div></body></html>

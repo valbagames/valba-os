@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 18:23:25 +0000
+Description: Repositorio VALBA OS
+Label: VALBA OS
+Origin: VALBA OS
+Suite: stable
+MD5Sum:
+ b16c6a81edbabf1de605f411858e2e40              174 Release
+ e26f3791b3b8a0473f3db708893a13fb             5205 main/binary-amd64/Packages
+ ffa5c1dbcbdb3d9ded9c72a62df42b4e             1985 main/binary-amd64/Packages.gz
+SHA1:
+ 72837b0459c09449738032a3c58bee989e5af25e              174 Release
+ 8f7973b10c29c2e342bcfc7fbbdc54f5eee7fe97             5205 main/binary-amd64/Packages
+ 030c87c7cdd9896e52a8bb59ed02649f4dae40e2             1985 main/binary-amd64/Packages.gz
+SHA256:
+ 59c1c494c4d5f523eac482ba26f3bdc3153342412a3d9427d87db2bdb24685be              174 Release
+ 9a618146ac2205cc165ad6ee3be2324fbb02465940958aa9eed0421577093182             5205 main/binary-amd64/Packages
+ bac583e5861147da70fca0b4ec08c6765ae32b71ecd290b4be9b8aeb12ca7f85             1985 main/binary-amd64/Packages.gz
+SHA512:
+ bb32e40d4feed5f7da93d8c7a1a96b8ed4b04e567f7c792fe2d719b5f0cd8380d85313ef9f6d567a43b25768a158be771e042ce6e479f369d95a9651ae0ad55d              174 Release
+ 648548722b9a691482c8cbfd1c0d21dc17e8fe4ed52fe41c7e8ff0a2b4dc7a9f6f4e679b7d109027a49284c12bd928c0a718002b013af9357b29e80d7cddfa73             5205 main/binary-amd64/Packages
+ 398c7baf4676724a97a2aaab3db7aac9bd96e7fbe25811125e5a1feb2f9022cf8d480edf941e92e69d5a80461e0a352e8c9abd0f918ac44a6920f0912fea8f75             1985 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEXzvNQ3bXREp0ehftEAD6Olwr5XkFAmsqwB0ACgkQEAD6Olwr
+5Xk1Hg//ZHPg5AHTRdC2QVe/PsE9/1ZwYAKpTsVz1DSWDq/RWDuU++eW56npSMd3
+fbAVszU005+baM+lTL9vOjskmADD5HvMj174fyPopRKX0CgPdb/VIwRnsNpZmThU
+u6KzmAD6KY+CvLUQkrApfSDn+jLgiBxjyog+yXOsHkfbLuMIaueGuaB6rKiZMq2a
+bGKothSVgFtHHkDnDU2V9ffY4z2SSB2kiEIjWLuvzHWK3nnEa9zz+GlztXD5FvMi
+Ospgy+0T8/C5FGQcy1l5ASMVsQtNLOX1OP+Qe4cyTyr7Nj+NwolU0j6UQsn3tiSX
+eIGQZUXOjO6HFgt7nDXZj6dNQ8yKXtizLClV96BqjKK2HhVF5ZjAj8P6IeHcJO2r
+9zWVSdNM64/aU29mKTvGo/8EL4EfXhSV8unyecDxx621lfvZZUIKvl0zYQt+T9vN
+aRK6cMrIVLXhdoP50FbU6nFb3LAKal5BfiiTponOje+Ih3IvlqL9VXGABqyyiT4f
+vTlujejrcDJWSDGMm3mY1NTenoVOKJguISOVr6lF9wrwXdCFW0mSkDUf3FkYK+jk
+NESkSOPlW63i8KW9K6MB9+Pn0KfbYpQSdqM02ks8CJkxS9lxEtWBcU3UKFNpqRIs
+Uktwqq3J60D0prA4qPCuHMxTWM9FIUOEYSSoITnzfhSw4eOuIqs=
+=caoo
+-----END PGP SIGNATURE-----
