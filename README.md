@@ -5,6 +5,9 @@ paneles, configuración, Valba Sound, Wi-Fi, fondos) se actualiza desde aquí,
 sin depender de la distro base para lo nuestro. La base sigue recibiendo sus
 actualizaciones de seguridad normales.
 
+Web y repositorio online: https://valbagames.github.io/valba-os/
+Código: https://github.com/valbagames/valba-os
+
 ## Principio VALBA OS: siempre ligera
 
 Orden de Alfredo (22 dic 2026): en este repositorio siempre mantendremos la
