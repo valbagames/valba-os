@@ -111,4 +111,4 @@ Regla de oro: si la app es pesada, se avisa antes de agregarla.
 VALBA OS se caracteriza por ser ligera.
 
 
-Versión final consolidada 1.0.8: login sin figuritas, Valba Studio 2, Valba Captura única, actualizaciones VALBA OS, Valba Store conectada a valbagames y metapaquete valba-os-apps. Guía: GUIA.md
+Versión final consolidada 1.0.9: login sin figuritas, Valba Studio 2, Valba Captura única, actualizaciones VALBA OS, Valba Store conectada a valbagames y metapaquete valba-os-apps. Guía: GUIA.md
