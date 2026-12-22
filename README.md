@@ -5,9 +5,6 @@ paneles, configuración, Valba Sound, Wi-Fi, fondos) se actualiza desde aquí,
 sin depender de la distro base para lo nuestro. La base sigue recibiendo sus
 actualizaciones de seguridad normales.
 
-Web y repositorio online: https://valbagames.github.io/valba-os/
-Código: https://github.com/valbagames/valba-os
-
 ## Principio VALBA OS: siempre ligera
 
 Orden de Alfredo (22 dic 2026): en este repositorio siempre mantendremos la
@@ -21,7 +18,7 @@ eso. Toda versión nueva debe cumplir:
   sin una ganancia clara para Alfredo.
 - Iconos y fondos optimizados, paquetes pequeños.
 
-## Paquetes (versión 1.0.4)
+## Paquetes (versión 1.0.2)
 
 - `valba-os` — metapaquete completo
 - `valba-escritorio` — barra de inicio bonita, menú conceptual, paneles
@@ -40,8 +37,10 @@ repositorio se ve al cerrar sesión y volver a entrar.
 
 ## Llave de firma — respaldar
 
-- La llave privada de firma **nunca se publica** en este repositorio.
-- Pública: `valba-os-key.asc` y `valba-os-key.gpg` en la raíz.
+- Privada: `repo/keys/gnupg/` (permisos 700/600). **Nunca publicar ni
+  pegar en chat.** Es la llave que firma el repositorio: respaldarla en
+  un lugar seguro; si se pierde, hay que crear otra y reconectar cada PC.
+- Pública: `repo/public/valba-os-key.asc` y `valba-os-key.gpg`.
 
 ## Publicar una versión nueva (para Muse)
 
@@ -49,7 +48,7 @@ repositorio se ve al cerrar sesión y volver a entrar.
    (sin texto visible de marcas ajenas, solo VALBA OS).
 2. Construir y firmar:
    ```bash
-   VERSION=1.0.4 bash ~/workspace/valba-os/repo/build-repo.sh
+   VERSION=1.0.2 bash ~/workspace/valba-os/repo/build-repo.sh
    ```
    Eso crea los `.deb` en `repo/public/pool/main/`, regenera
    `Packages`, `Release` e `InRelease` firmados.
@@ -110,15 +109,3 @@ Para Muse, el camino es este:
 
 Regla de oro: si la app es pesada, se avisa antes de agregarla.
 VALBA OS se caracteriza por ser ligera.
-
-## Agregar una aplicación manualmente
-
-1. Di el nombre de la aplicación que quieres en Valba Store.
-2. Se verifica que existe, que es ligera y se prueba.
-3. Entra al catálogo o se empaqueta como `.deb` firmado en `pool/main/`,
-   se regeneran `dists/` firmados y se sube una versión nueva.
-4. Tu PC la recibe sola con el Centro de actualizaciones VALBA OS.
-
-No basta pegar un archivo suelto: sin firma e índice, apt lo rechaza
-por seguridad. La versión 1.0.4 incluye Valba Store, figuritas
-transparentes y barra delgada de 40 px.
