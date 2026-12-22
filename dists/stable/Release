@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 22 Dec 2026 19:34:26 +0000
+Date: Tue, 22 Dec 2026 19:42:26 +0000
 Description: Repositorio VALBA OS
 Label: VALBA OS
 Origin: VALBA OS
 Suite: stable
 MD5Sum:
- 2e1651ac73c32344776630508f3c0d06              174 Release
- 789834843593d2588dd3de7b5c8c3a3c             6582 main/binary-amd64/Packages
- 4ad2faf58cc06c65a7662eb9ee692ad5             3276 main/binary-amd64/Packages.gz.b64
+ 9ff4a747f50ccf7326b1fac7263bfeed              174 Release
+ 42579ca793937f80379c73cf649549c7             7563 main/binary-amd64/Packages
+ 1d881447e0087fa666aa4d1c47a90859             2891 main/binary-amd64/Packages.gz
 SHA1:
- d9967fe7ef0b0451cb965050d88403a9bfd753ac              174 Release
- 8060c04df796237298ff2f6d34ccdc2a8a4b2a2e             6582 main/binary-amd64/Packages
- f06e3717671d18ed6c3967dbad086fb24ffbf6a8             3276 main/binary-amd64/Packages.gz.b64
+ 6ccc84c0b69978ac64c2123a54c1c3539893ee2a              174 Release
+ 5b665bbd2cc4998ab5ea421057cfcfc2aacde442             7563 main/binary-amd64/Packages
+ 2e48da12a0f80fd094f68693ca9254de43c5e3c8             2891 main/binary-amd64/Packages.gz
 SHA256:
- 10f185104197140a285a69c7f87d70508404c4580d4b164eb31b6eb4c611cb48              174 Release
- 4e7adea4840161e2d52431b28469dc570fc547a34bd2353d34a35dfabc252842             6582 main/binary-amd64/Packages
- 69a4ceffe0db30b490f0bf0ff611276e7c3338f464d1b1c06c150fc813877342             3276 main/binary-amd64/Packages.gz.b64
+ 4414a2cb4c2cb2355eeddc59d2264ba552125b2c5658a7a9bd2faf61f66995fe              174 Release
+ 7b9abe80205cd961ab55be6d44989e33cfecd2c485f70e03e020591642ab9dd2             7563 main/binary-amd64/Packages
+ bd645a0de01c327cafbbb4aa8838dc897bfbc2ee1cb336ca514e18529eb5a0f4             2891 main/binary-amd64/Packages.gz
 SHA512:
- a42c17bc180ef23293eb11810ed3b312633799eec4610585d4dcc7058fd6b9bbb9d8a72302c6d314084d141dbf3f8bfed10600e349e52d586a25b51b409be4ea              174 Release
- 4c5642ac97e36c248e4c27feef01d010cd1632f4b82d477e5117f81b2148e2d5b8cc31402f442c5205b286826d705105a9a8061c341dce63c869fd658c115944             6582 main/binary-amd64/Packages
- bf54fa582d01f5af8a5f59944b9b353e7872064cbfae2612e7ebb67755b9c7fc91e2de43760c37209424e0e80e110fb9cb2c0a16b16f2be60ed7ff4b30612686             3276 main/binary-amd64/Packages.gz.b64
+ a1b3267e730422cdccfe98c42a73733d53934022f962317e11345535760044468d57751d6886196e168c3d42ff8ad59fb1a8fc1537075218ae770942243bb634              174 Release
+ ead763aef600e7b83f5667f4db27afbb6f762f29c6748b48e97072b30699dbf6884dbb7154e41c1ffc60e5cb0d8463f2386681d266828ef710ec58120b2e3367             7563 main/binary-amd64/Packages
+ 5bcc081e0a1b80fbea8565700b6f6487a426a395c4fe5a53462754a059f9215cbd9562777aacc6cfa1058d40a7cc0c46150fb6168dd5baf3a7a74cc233b1b534             2891 main/binary-amd64/Packages.gz
