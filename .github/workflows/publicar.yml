@@ -1,0 +1,52 @@
+name: Publicar VALBA OS
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  materializar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Materializar paquetes binarios
+        run: |
+          shopt -s globstar nullglob
+          changed=0
+          for part in **/*.b64.part00; do
+            base="${part%.part00}"
+            cat "$base".part* > "$base"
+            rm "$base".part*
+          done
+          for f in **/*.b64; do
+            base64 -d "$f" > "${f%.b64}"
+            rm "$f"
+            changed=1
+          done
+          echo "changed=$changed" >> "$GITHUB_ENV"
+      - name: Guardar binarios en el repositorio
+        if: env.changed == '1'
+        run: |
+          git config user.name "VALBA OS"
+          git config user.email "valba-os@valbagames.local"
+          git add -A
+          git commit -m "VALBA OS 1.0.3: paquetes binarios firmados"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+  desplegar:
+    needs: materializar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
