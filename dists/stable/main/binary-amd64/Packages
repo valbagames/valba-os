@@ -270,6 +270,27 @@ Description: Barra de inicio VALBA OS en Rust con interruptor
  al arrancar y deshacer reversible. Parte de VALBA OS, la distro
  ligera de Alfredo Torrealba.
 
+Package: valba-barra-rust
+Architecture: amd64
+Version: 1.4.1
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: libc6 (>= 2.39), libgcc-s1, libgtk-3-0t64 | libgtk-3-0, libgdk-pixbuf-2.0-0, libcairo2, libpango-1.0-0, libpangocairo-1.0-0, libglib2.0-0t64 | libglib2.0-0, libx11-6, python3, python3-gi, gir1.2-gtk-3.0, x11-utils, bash, coreutils, mawk | gawk
+Filename: pool/main/valba-barra-rust_1.4.1_amd64.deb
+Size: 431476
+MD5sum: 8a55b506f4d1ba34fb5225b6079772e7
+SHA1: 6bb92bef7a14bdd03fb4ac19d49186bc5e1b8da6
+SHA256: 65dad593ccd95176fcd0ee21f4f7ef84e94e04652669dc897635cbc6cd41ba18
+SHA512: fef39d0c89d2133012157185569e5a9dd39f13cd0b0422b17d3e6cb5ea2fa5ef564039d4fc0de06962d871c06e0619b76890795ce111dcff6c285e26bbc7b46f
+Description: Barra de inicio VALBA OS en Rust con interruptor
+ Clon en Rust de la barra de inicio VALBA OS (barra 40 px, menú
+ Inicio, tareas, edición y liberar memoria), ligero y sin
+ Electron. Coexiste con la barra anterior en Python: interruptor
+ Anterior/Rust en Configuración, fallback automático si Rust cae
+ al arrancar y deshacer reversible. Parte de VALBA OS, la distro
+ ligera de Alfredo Torrealba.
+
 Package: valba-captura
 Architecture: all
 Version: 1.0.10
@@ -1294,13 +1315,13 @@ Version: 1.2.0
 Priority: optional
 Section: x11
 Maintainer: VALBA OS <valba-os@valbagames.local>
-Depends: valba-escritorio (= 1.2.0), valba-configuracion (= 1.2.0), valba-sound (= 1.2.0), valba-wifi (= 1.2.0), valba-fondos (= 1.2.0), valba-captura (= 1.2.0), valba-store (= 1.2.0), valba-login (= 1.2.0), valba-studio (= 1.2.0), valba-instalador (= 1.2.0), valba-ayuda (= 1.2.0), orfeo (= 1.2.0), valba-notas (= 1.2.0), valba-copias (= 1.2.0), valba-backup (= 1.2.0), valba-temas (= 1.2.0), valba-tareas (= 1.2.0), valba-usuarios (= 1.2.0), valba-barra-rust (>= 1.4.0)
+Depends: valba-escritorio (= 1.2.0), valba-configuracion (= 1.2.0), valba-sound (= 1.2.0), valba-wifi (= 1.2.0), valba-fondos (= 1.2.0), valba-captura (= 1.2.0), valba-store (= 1.2.0), valba-login (= 1.2.0), valba-studio (= 1.2.0), valba-instalador (= 1.2.0), valba-ayuda (= 1.2.0), orfeo (= 1.2.0), valba-notas (= 1.2.0), valba-copias (= 1.2.0), valba-backup (= 1.2.0), valba-temas (= 1.2.0), valba-tareas (= 1.2.0), valba-usuarios (= 1.2.0), valba-barra-rust (>= 1.4.1)
 Filename: pool/main/valba-os_1.2.0_all.deb
-Size: 1052
-MD5sum: 59afb7c339d2c5b6f0e88f054055fea3
-SHA1: 6eae97012ad425456c5c8d54d8c6ee13559dfae7
-SHA256: badd6daaf5a5358ea4f2797a57be35922ed0df6809660431914b32f206e5a2e7
-SHA512: a1efe05e0d74ad9aeb3332bebe074a2c3c8af2ace8381012aabe22556f85aa9ca0c158c704b6d8fe3de5e81cc5992f7cef302281655809ed022335b75d090120
+Size: 1032
+MD5sum: 6bea53f87f7ef1c9ebdb6c78230c73b1
+SHA1: 4ef85c5a4ed640ac94ecc5b5ea34f22f8ce6a847
+SHA256: 6d7aa765bd0fe9960cc6a36378bac53812f67329c6430a0b7a457756fa18035e
+SHA512: 3d152ba4861d17fbcf58c9f784c8919f8b29a23a81878c0c6ee2b3e8138d3cd0277c68eff56c86a7133bc48cbf2e1fb4edb30c42cbca2f5623b1e3c90641cd7b
 Description: VALBA OS completo
  Parte de VALBA OS, la distro ligera de Alfredo.
 
