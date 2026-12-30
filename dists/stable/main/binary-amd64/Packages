@@ -1,3 +1,19 @@
+Package: lente
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: valba-escritorio
+Filename: pool/main/lente_1.3.0_all.deb
+Size: 178812
+MD5sum: 0b7aa7e8cff4754fcf124b24ce50ba13
+SHA1: ee09cf65a617e517b19cb373444fefd49fd92318
+SHA256: 338c4b207f54641f3b132e788d727e193a74f80d7c01f21ed52ad3266ce0f707
+SHA512: 8d85eec5d7b8c1a63e48323606bc5230851f776e270e48309a8029251699e53b8a4538ff1da8c8e46745e93df30760cff7d4ea7d673d8168f004ba5ac660c0ec
+Description: Lente: visualizador de imágenes extremadamente ligero en Rust
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
 Package: orfeo
 Architecture: all
 Version: 1.1.0
@@ -34,6 +50,41 @@ SHA1: 25e931bd8b3ec2521a11ca6f284459b0a0d618a4
 SHA256: 4e039bf4c208aa6bf73e1447308f4ff9807ee1dfcb7fc434252b24af54345258
 SHA512: e68fd113b81759e100bc9292ce26ec1975856aaf4b6f0b49ef2c28538bcad3c148b950eab20817845b17b2c738a9a9c7020684d02d94d653bfad4fadd7dd380d
 Description: Orfeo: reproductor de música y vídeo en Rust
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
+Package: orfeo
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: mpv, valba-escritorio
+Recommends: ffmpeg, yt-dlp
+Conflicts: valba-player
+Replaces: valba-player
+Filename: pool/main/orfeo_1.3.0_all.deb
+Size: 503112
+MD5sum: e572e8b445a94b5e94334fc2e56a7398
+SHA1: 9c50f7f2974922470d4e26dabb42571e299c9f47
+SHA256: 06fd8cf281553c0de1c83f6d4101e30bd6e94dd7e921a95aa7c5cacc2aa6f942
+SHA512: 127860897f1226a92eb567cbcb18e606aaf902757b4ccd9bf6859cac2789593529989aa092d25461c7d8cbbd591acaab6f97a67e0b62ab11610d257a4dc2de46
+Description: Orfeo: reproductor de música y vídeo en Rust
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
+Package: prisma
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: valba-escritorio
+Filename: pool/main/prisma_1.3.0_all.deb
+Size: 184578
+MD5sum: 5bad1ee2b6d825c93d73978a24ed136d
+SHA1: b6f8eecebb873d6aa6b8191afac681b9ebb107f1
+SHA256: 65a05d19eef9292cc474794904717b2218c5de9532e3a6dfc041c32351266f7f
+SHA512: 1a32cbe3ce65255152de3352f562c019b79682358210963fbb9e8a69c3b238ff776b1f621fd6a9e4d071e535339aec7c81a37b67305ed701205d879430d5ee2f
+Description: Prisma: calculadora cristal bonita y única en Rust
  Parte de VALBA OS, la distro ligera de Alfredo.
 
 Package: valba-ayuda
@@ -196,6 +247,22 @@ SHA512: 146ccaa49b6f258a1f0f278c9b60d9839874aa5d07b2c1b5e8ea30acd119270dba6eae71
 Description: Ayuda VALBA y Wikipedia VALBA: guías y cada programa explicado
  Parte de VALBA OS, la distro ligera de Alfredo.
 
+Package: valba-ayuda
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, valba-escritorio
+Filename: pool/main/valba-ayuda_1.3.0_all.deb
+Size: 1340814
+MD5sum: 8b2dc32ec1557fcf84b5ed03eb3cf2d6
+SHA1: bf52762ae88d36d03821fe4ddde1e6cfabedf0a7
+SHA256: b3ed51dc8db69103696c6bc559046b36bf830c887ad46ba4ed99722d1f865e01
+SHA512: 4dbb7dafb9f503fe9ef0572bb30eb2ae51f86e2707d17c83bc29f7f9469a0e21362ffc40fbfcb52093f020e3e38ea53b7089ea23a61cbc99870916e5ccc72a1b
+Description: Ayuda VALBA y Wikipedia VALBA: guías y cada programa explicado
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
 Package: valba-backup
 Architecture: all
 Version: 1.1.0
@@ -225,6 +292,22 @@ MD5sum: 76f32739e751ddcfbcf4ac6ec98a88f4
 SHA1: e15167a0660237578cd0b71156deaf28bcb0cb12
 SHA256: bfc64bbc1cd88649148bc1711c5f1b6831d18347ea8e5577e09fac3d1e324e66
 SHA512: 0bfd47823c6d453ac5c4a763e9e67464135245e103fd5e689a486044dbae7b4425748500eda5fce3c9593207ac6261b24e2f34c20a5db64a8087d59693d7ab40
+Description: Valba Backup: puntos de restauración, copia completa, sistema Live e instalador, en Cristal VALBA
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
+Package: valba-backup
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, valba-escritorio
+Filename: pool/main/valba-backup_1.3.0_all.deb
+Size: 899092
+MD5sum: 63f3998fe30fbc67282808fb818c67ca
+SHA1: d3c8ace75a0f5ca4eb484a368f18d4ea0c422cd7
+SHA256: f17718246b1f267248cf1e1a02f68fb4e8e51190f34f1cc05c14ac81598b099a
+SHA512: ec808ab6c8f3d7defe02d6652fce5e39710a8909dd53497a615918d3724422e6a2dd4194ce7b649e8db9bdba5cbf68cdddb7b412bb510011dc789575584632aa
 Description: Valba Backup: puntos de restauración, copia completa, sistema Live e instalador, en Cristal VALBA
  Parte de VALBA OS, la distro ligera de Alfredo.
 
@@ -381,6 +464,24 @@ SHA512: 124f91ba97e8b6144effd3798b085844f19f12958511c80fe40dc9407c497bdc68435835
 Description: Valba Captura: selecciona área, dibuja, copia o guarda
  Parte de VALBA OS, la distro ligera de Alfredo.
 
+Package: valba-captura
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0
+Conflicts: screenshot-antix
+Replaces: screenshot-antix
+Filename: pool/main/valba-captura_1.3.0_all.deb
+Size: 8554
+MD5sum: 3d23c3dd822601a4ecf04bdb58de8f77
+SHA1: 6b6947b5403060a3aa19a4297a49e54199d79e5d
+SHA256: 31ffdd7636937d68eec7b4a423d5d43b718d12381781fd03f024b67f2665cd5b
+SHA512: 085909b97899e3dcc42085afcf4673ad03b304669c27b0338970cd1f4e1bdc08cb29dcb3bcc7ca967c1cf230db7eca7702e284e9ceca8f9b688776f520d5c1e9
+Description: Valba Captura: selecciona área, dibuja, copia o guarda
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
 Package: valba-configuracion
 Architecture: all
 Version: 1.0.10
@@ -461,6 +562,22 @@ SHA512: d546fa0c2570738a724dbc8c29854baa55a25e287c4fb84df00d9a57a0dd6399626d66c9
 Description: Configuración VALBA OS
  Parte de VALBA OS, la distro ligera de Alfredo.
 
+Package: valba-configuracion
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, mpv, valba-escritorio
+Filename: pool/main/valba-configuracion_1.3.0_all.deb
+Size: 20264
+MD5sum: f1481b702a73438739a23c4655b5587e
+SHA1: c934d3f50d9b7f2e521e2accd503658625acdd19
+SHA256: 9bd1cdf9d8e5048976e24c35da7e62268a9dd73cbac9b0ab834980f7f9231eaa
+SHA512: 2661ce03122309075b2dd1d062f606fd09c19bfc6540cf81198eb054ce89ff9a513e73a4a93f82662559ccf43a9de64bff8cef5576d66570da037bdc5fe77546
+Description: Configuración VALBA OS
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
 Package: valba-copias
 Architecture: all
 Version: 1.0.19
@@ -506,6 +623,22 @@ MD5sum: d1eadf6ea87272775343e4bc4e6efe12
 SHA1: f1a9b911a0ca3260e2e88c0c117b168516803f04
 SHA256: f9c8466dca077d8d79a81ec9d3d48f5e886dec440cf504fe7f4de4efd65eac56
 SHA512: b404b3dfb2d5c0e005d5d13c77a7cf9a14fd513c71a31f7a9efd814380d17319bf6c8196f70ce2d589b1dd8ebab0198cb24bf11274fd6dea5fc3555f63914f5d
+Description: Copias de seguridad VALBA: pregunta primero y solo genera la copia si el usuario quiere
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
+Package: valba-copias
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, valba-escritorio
+Filename: pool/main/valba-copias_1.3.0_all.deb
+Size: 8230
+MD5sum: 3466bcea0de038a05fd3b9ef742b3d82
+SHA1: 48078d1feb58c736bc05af55b95919d95045ab76
+SHA256: 88a1564a544ebd4982906f8d48a5c024a012e0616922c8296a8c0c19479cf048
+SHA512: 16d00bc657a650c2f02fb09fa2d29058eb240046d9fa78a58c8cbb7b5ca2ce26b055541b3607bcf2211de1c4eb4dd4e75583101ce0fd82074e9419fe5ee09a5f
 Description: Copias de seguridad VALBA: pregunta primero y solo genera la copia si el usuario quiere
  Parte de VALBA OS, la distro ligera de Alfredo.
 
@@ -669,6 +802,22 @@ SHA512: 7d67ca521c1fa6a91bcd45fe21b1547e5442d484542d94336ddbf9b8ecba731e18f023e4
 Description: Barra de inicio, menú, paneles, notificaciones y Mi Valba (discos) VALBA OS
  Parte de VALBA OS, la distro ligera de Alfredo.
 
+Package: valba-escritorio
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, python3-cairo, picom, feh, scrot, python3-dbus, libnotify-bin, udisks2, pcmanfm, pciutils, usbutils, alsa-utils, x11-xserver-utils
+Filename: pool/main/valba-escritorio_1.3.0_all.deb
+Size: 149032
+MD5sum: 492f1505d73be99b521c06879aa683f5
+SHA1: 45b269207569f975264cc42b2df2690088ce2feb
+SHA256: 0c64b1d9fe359cfe377536ce175f2cf36ec497e8a20f4067a77d934df15f0692
+SHA512: adf99a164d3f7ba20a9c314826e5466a47f3055433ff8696713dac1f4a1d1f3f56ac6ef83a38429e7c20acd5aa7812333adc6d7719bda97fcdeb5e13580caf89
+Description: Barra de inicio, menú, paneles, notificaciones y Mi Valba (discos) VALBA OS
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
 Package: valba-fondos
 Architecture: all
 Version: 1.0.10
@@ -749,6 +898,22 @@ SHA512: e91490c87a19285303601b6f4f526af9d089527c10b6b7b281b2580576fd812679b1d29a
 Description: Fondos VALBA OS y Valdorian
  Parte de VALBA OS, la distro ligera de Alfredo.
 
+Package: valba-fondos
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: feh
+Filename: pool/main/valba-fondos_1.3.0_all.deb
+Size: 5963020
+MD5sum: 16d31e8de8e247f0529a97bf9de56cd5
+SHA1: e7b8a49e295a7fd86aa7b089a50b58822674508f
+SHA256: aed019ed1ad726873e542eb9af053c4e9f26159703642a1ebcb2d34d5820e2dc
+SHA512: c271a38056cbad0ff055c71fa0adfed150ff3611bb84dd416d903c6ab442c1c0a4e1d889209ad3d56412909a425b274657506228866ba901f800821dc53f4d38
+Description: Fondos VALBA OS y Valdorian
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
 Package: valba-instalador
 Architecture: all
 Version: 1.0.11
@@ -810,6 +975,22 @@ MD5sum: 5e34527676ff356d2716b4ad813d621c
 SHA1: 72703ee55037ba481e150d90a413a761dd97afa0
 SHA256: 3556c91dfe5268062acf8ce3d841f4023ccca6cf55f58c2f36e67bc26769923b
 SHA512: 4de36016216973011769608b1094237f93f62dd1c995dd20f99e038a5422fa4b3682b757f4fb6579712819aad90f59195e707c347540254b869e78a7aead38f1
+Description: Instalador gráfico paso a paso de VALBA OS
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
+Package: valba-instalador
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, valba-escritorio
+Filename: pool/main/valba-instalador_1.3.0_all.deb
+Size: 10490
+MD5sum: 16762e4405c07ad331e23e02c4e98862
+SHA1: da9a973f1ca86a75ada5f359d36591acda4e5da1
+SHA256: fe49c97a577753ad19358a9ec0d7af2280cb01d11cea61546c4539103b46c726
+SHA512: a57b995eedaab67d571b85437e2a0ef3acc3bb728d8a521ebc6a01628e4d33f8a6984c3de7eba9a04ce37a1efe5866d0f0f4c28e30eea94688770e42f01c3e5b
 Description: Instalador gráfico paso a paso de VALBA OS
  Parte de VALBA OS, la distro ligera de Alfredo.
 
@@ -893,6 +1074,22 @@ SHA512: 7dbd372617087e4a3a6804b6cc9ba71648e81d11bcca13a7c331d2654b8489ea62047b50
 Description: Pantalla de inicio de sesión VALBA OS
  Parte de VALBA OS, la distro ligera de Alfredo.
 
+Package: valba-login
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: slimski
+Filename: pool/main/valba-login_1.3.0_all.deb
+Size: 51274
+MD5sum: b0a7e5122c1cc084d91a938021e51f49
+SHA1: c5acaae38df8394d410abc65458c35e502a3549e
+SHA256: c1a20a6191e1cd8cba741973a07b47d578a8b1f8c1ea11b19aef53471afdcbe5
+SHA512: a71e5a7757a0de34fba25ccf212a961c3e5029aa7c1018c8048de9c1f90933f3b92a772c90f65fa7cf5f53aab0ea1b3d3c04b3053e56a9c06b6d209690ab71ab
+Description: Pantalla de inicio de sesión VALBA OS
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
 Package: valba-notas
 Architecture: all
 Version: 1.0.19
@@ -938,6 +1135,22 @@ MD5sum: fc27d4d5b9746c232c7b288c0ebf4499
 SHA1: 26a7875e4c9d0ba3064cf5dedf4c1c2dd188164a
 SHA256: 335bbb8e16d79a21195443e9cdebb329a9c1066d1b12986e9f489516a5b0e165
 SHA512: 5060a4c758fb3ac2d3ff02d61bca74d8be2115dcb4c429763057927442895a679ab18f1d46fd3c62c1c7a2b866742a15499d33c45ce1dbb45a908a50982a784b
+Description: Notas adhesivas VALBA: notas rápidas en el escritorio, cada una con su color
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
+Package: valba-notas
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0
+Filename: pool/main/valba-notas_1.3.0_all.deb
+Size: 7064
+MD5sum: 58f1753112ac06c436ed016ba110914c
+SHA1: 072ef564534e07579ea1896ae4f31d06e1a2f0a8
+SHA256: 81ea70e04e39220e27447540da00cb9f4f60cf9dc8a11fb6bd05f905448b1789
+SHA512: 03f97c2c0f68428e3ec468df5350cf16a8440e45e6aadceb94398ef5ace17522e0515db62f26f2ba52e6186bde08cb0fa99454c94a63e4de255e1a85c3e8e80d
 Description: Notas adhesivas VALBA: notas rápidas en el escritorio, cada una con su color
  Parte de VALBA OS, la distro ligera de Alfredo.
 
@@ -1133,6 +1346,22 @@ SHA512: 6da13edfd05d5b57ca69db5a6faaf5d8bf8496fbfaf13981182a24574a904a4b9bb40c8d
 Description: Programas libres de VALBA OS
  Parte de VALBA OS, la distro ligera de Alfredo.
 
+Package: valba-os-apps
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: valba-os (= 1.3.0), firefox-esr, claws-mail, hexchat, transmission-gtk, libreoffice-writer, libreoffice-calc, libreoffice-impress, libreoffice-draw, libreoffice-math, cherrytree, geany, kdenlive, openshot-qt, mpv, celluloid, easyeffects, qjackctl, qsynth, mirage, mtpaint, simple-scan, pcmanfm, gparted, synaptic, htop, file-roller, luckybackup, grsync, dosbox, gnome-mahjongg, flatpak, preload, kdeconnect
+Filename: pool/main/valba-os-apps_1.3.0_all.deb
+Size: 4046
+MD5sum: 5da50c8d456edaa8f5c50df9c4aadc60
+SHA1: bb6a8355bb325e4b07ceaa06387fe52a13bd1d6f
+SHA256: 7dd9aea3e03ed0f7f42569f3878a553e312a5989336322b512fb0b1098e0fb71
+SHA512: 41630ee518128a18eb1075479c68a563cad49b631e399379ead89c6078dfee2d8f1a84b1e51659993ca68d6eb0405a7828f7bddcb48a3d14177f7f628f801b60
+Description: Programas libres de VALBA OS
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
 Package: valba-os
 Architecture: all
 Version: 1.0.10
@@ -1325,6 +1554,22 @@ SHA512: 3d152ba4861d17fbcf58c9f784c8919f8b29a23a81878c0c6ee2b3e8138d3cd0277c68ef
 Description: VALBA OS completo
  Parte de VALBA OS, la distro ligera de Alfredo.
 
+Package: valba-os
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: valba-escritorio (= 1.3.0), valba-configuracion (= 1.3.0), valba-sound (= 1.3.0), valba-wifi (= 1.3.0), valba-fondos (= 1.3.0), valba-captura (= 1.3.0), valba-store (= 1.3.0), valba-login (= 1.3.0), valba-instalador (= 1.3.0), valba-ayuda (= 1.3.0), orfeo (= 1.3.0), lente (= 1.3.0), prisma (= 1.3.0), zumbido (= 1.3.0), valba-notas (= 1.3.0), valba-copias (= 1.3.0), valba-backup (= 1.3.0), valba-temas (= 1.3.0), valba-tareas (= 1.3.0), valba-usuarios (= 1.3.0), valba-barra-rust (>= 1.4.1)
+Filename: pool/main/valba-os_1.3.0_all.deb
+Size: 1066
+MD5sum: 837e4941784d76e2c81f70704fa384f0
+SHA1: cd806cccd2a611160f1097a20db841b3dcbd2c31
+SHA256: 3006bae17be51976eac736a3e58decc5f023b1c1d219c861b516a982d8d43946
+SHA512: 78c62a6d0c44ffb7afdb30714d750e063d86bac8b96ca0f5622b943d2533f00911722a4069420653784e5da68aa0a6fc30afcd6095ae70cfdc14011bbb0a524a
+Description: VALBA OS completo
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
 Package: valba-player
 Architecture: all
 Version: 1.0.15
@@ -1470,6 +1715,22 @@ MD5sum: 7aa35810fcb10efc00a517b91a59596d
 SHA1: cdeb3d181b598ced101ba309510fd11407d466fe
 SHA256: 65fb9dd212a7f30f66b8de52dd7e059e52a43d17861a5cfcd0e46c381c8e21e3
 SHA512: 5eb22f33e6b57bd89ba9a42f47eb62e5133946d9a047af7b7e777a07f687a40a28a2dce7489238e9a3d0df3709dfa8dfd0e4bae5451011bcf89b66bed7a38595
+Description: Valba Sound: volumen, ecualizador y patchbay
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
+Package: valba-sound
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, valba-escritorio
+Filename: pool/main/valba-sound_1.3.0_all.deb
+Size: 18076
+MD5sum: c8960a349ef443c410f3e3498c7905b2
+SHA1: a7d666d2a1e1dfd34ef2ef34a821735c4326a3a0
+SHA256: c53f4c6fadfa25c11905123930f41dad30c3f1de1302487ad7ed4dd577c73c55
+SHA512: e77a015821ee2a58a44ccf5056cd9b14dc5744271065a5a89db5a44a255359bcbaeb9393eab162313bef62ab5b11678a051763490cd08a16ceed8297f43e33ca
 Description: Valba Sound: volumen, ecualizador y patchbay
  Parte de VALBA OS, la distro ligera de Alfredo.
 
@@ -1665,100 +1926,20 @@ SHA512: 760952b0d70dfbb15d15914247805bba185af7cda9b5fed574468e71b13da064889e4f32
 Description: Valba Store: tienda de aplicaciones VALBA OS
  Parte de VALBA OS, la distro ligera de Alfredo.
 
-Package: valba-studio
+Package: valba-store
 Architecture: all
-Version: 1.0.10
+Version: 1.3.0
 Priority: optional
 Section: x11
 Maintainer: VALBA OS <valba-os@valbagames.local>
-Depends: python3, python3-gi, gir1.2-gtk-3.0, ffmpeg, alsa-utils
-Filename: pool/main/valba-studio_1.0.10_all.deb
-Size: 28686
-MD5sum: 5a609fac87cfa6b8e7dc10ab89079ed4
-SHA1: aeba64ee6e37235b92087b4f3146aca4cf68ffc8
-SHA256: fd56e53048bcdeb65ffcf7bf0a24d42232358dca1115608bd2021ad87174b41f
-SHA512: 17c5ce84dde329c1f72372a835e4bdfe43ff9a5fd9eac8a05156a569a7463bc317c3201895978daa8e03cfe00edb4de3f10af50ec28a20c82bc923ed5a10d514
-Description: Valba Studio: estudio de audio de VALBA OS
- Parte de VALBA OS, la distro ligera de Alfredo.
-
-Package: valba-studio
-Architecture: all
-Version: 1.0.11
-Priority: optional
-Section: x11
-Maintainer: VALBA OS <valba-os@valbagames.local>
-Depends: python3, python3-gi, gir1.2-gtk-3.0, ffmpeg, alsa-utils
-Filename: pool/main/valba-studio_1.0.11_all.deb
-Size: 28690
-MD5sum: a5ac14c17ce6ef824cd0cd5522d12779
-SHA1: f8b29dc2f0bacd4b717215e86538d5ade5a91fc2
-SHA256: 6b11fd679ad5d836431dd55aade069de5e5565671dbf65b44f64c1083f90012a
-SHA512: 33f79ac5895bd513cdcd5163bb92d70fb691901812fe09a2603f243bac9a040d34e3b8cd85f15968f772c341cf20b9b6ce3aad621a93c9a149c251287e6e00b4
-Description: Valba Studio: estudio de audio de VALBA OS
- Parte de VALBA OS, la distro ligera de Alfredo.
-
-Package: valba-studio
-Architecture: all
-Version: 1.0.12
-Priority: optional
-Section: x11
-Maintainer: VALBA OS <valba-os@valbagames.local>
-Depends: python3, python3-gi, gir1.2-gtk-3.0, ffmpeg, alsa-utils
-Filename: pool/main/valba-studio_1.0.12_all.deb
-Size: 60456
-MD5sum: d8840fa63017f0a7ac9ed3c8afdae595
-SHA1: 844499f8e58bfc1948b70bd92104532f2eead5c2
-SHA256: fe4a4b90e77670127f5f747724b5082525b167e4a23a15723f34934807ee5645
-SHA512: aec9955b05b47c596f2cb2b4214601086145ae6921f5b766bbe894e4ae850bfc03eb0df3a7f765af45a339448fb706f70b58ac5a217ce590aeeee87a81b8f30b
-Description: Valba Studio: estudio de audio de VALBA OS
- Parte de VALBA OS, la distro ligera de Alfredo.
-
-Package: valba-studio
-Architecture: all
-Version: 1.0.13
-Priority: optional
-Section: x11
-Maintainer: VALBA OS <valba-os@valbagames.local>
-Depends: python3, python3-gi, gir1.2-gtk-3.0, ffmpeg, alsa-utils
-Filename: pool/main/valba-studio_1.0.13_all.deb
-Size: 65052
-MD5sum: ceec63683f39244dcf4fa6acaeae00f3
-SHA1: c5eeac740aeb23d9dd9a01dd1bc0af19393446a5
-SHA256: 9eb9bb46e6a248efed77afd379c4f4f23e4f0db424b859269899dde183bc5803
-SHA512: b180c69f0ad9bce821facc8663afe1e1f31fe3910671a7cbcf6bffb8474f348253354c8920a55d8c906cf8320a6f48b82856495499423a40dd7c1400e129ef88
-Description: Valba Studio: estudio de audio de VALBA OS
- Parte de VALBA OS, la distro ligera de Alfredo.
-
-Package: valba-studio
-Architecture: all
-Version: 1.1.0
-Priority: optional
-Section: x11
-Maintainer: VALBA OS <valba-os@valbagames.local>
-Depends: python3, python3-gi, gir1.2-gtk-3.0, ffmpeg, alsa-utils, valba-escritorio
-Filename: pool/main/valba-studio_1.1.0_all.deb
-Size: 266900
-MD5sum: 859ae6d9adc843dab06d3da4dd97e969
-SHA1: 97e24917e3d655640a202904ad529c0348bc8463
-SHA256: bc0a4343963f2643ef3ef5c8fa42baaa408ff6e12752ad3dad0ada8371af8e32
-SHA512: f26f4d7bf9c5957f9b3b3b92f5bc86c5aab8bfba4d8192cbf7574332ca6fdf846655f8ca0b27a63ca7004624d3f22df76bac6509fb26b350795fdae4d391b0dc
-Description: Valba Studio: estudio de audio de VALBA OS
- Parte de VALBA OS, la distro ligera de Alfredo.
-
-Package: valba-studio
-Architecture: all
-Version: 1.2.0
-Priority: optional
-Section: x11
-Maintainer: VALBA OS <valba-os@valbagames.local>
-Depends: python3, python3-gi, gir1.2-gtk-3.0, ffmpeg, alsa-utils, valba-escritorio
-Filename: pool/main/valba-studio_1.2.0_all.deb
-Size: 266886
-MD5sum: 56ea0bdb7a43236399d10d5e5621aead
-SHA1: 81affb5611a8218dfee7514afb1638dddecf26c5
-SHA256: 850958340bdbc4cae705bae441d3282b3e766c402640310e32130426641b105c
-SHA512: 9596f39b028d901c7dd459db94795fbddadd5a32f8f768cebb8a062c449873c4dc9a18941b20fdb6d589f1ae2551fd2591cffed2def9e79723a974c5a9a51542
-Description: Valba Studio: estudio de audio de VALBA OS
+Depends: python3, python3-gi, gir1.2-gtk-3.0, valba-escritorio
+Filename: pool/main/valba-store_1.3.0_all.deb
+Size: 1427380
+MD5sum: 99cad31b49ac3bec54516784fbffc00d
+SHA1: a58e0c8eb1964df048f9d87a862898e9886da2be
+SHA256: bc535e14079e29ab7c6017ef3e97a1715000601e40bd24a8ee6c195caca338ad
+SHA512: fb707c8de279efb9632be434fd415864188b3ef8ec33e45d47a8227ea94cac0567d642a916ff59bf5a6d89b334c982ac09603c5ebff16bcbe9d2f87966011c3c
+Description: Valba Store: tienda de aplicaciones VALBA OS
  Parte de VALBA OS, la distro ligera de Alfredo.
 
 Package: valba-tareas
@@ -1790,6 +1971,22 @@ MD5sum: 0c847014537f4fe943ab7046b2bbae5e
 SHA1: 9fa76570f4f98ff2a80e7ca7b05aa42ca86fcab0
 SHA256: 20af50c385ddf1256f6d039f6eeba82ee7ff79a2a288963a9296ab607b3fb522
 SHA512: 1a61224487fc6a695dd6c50aa1820b605ee2242e4081bc7b911391280ff802375ccf251dee33e01b130b093b1e010a131d0d597085f3e2cd00c2c93cc9eb95a1
+Description: Administrador de tareas VALBA: procesos, finalizar tareas y liberar memoria
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
+Package: valba-tareas
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, python3-gi-cairo, valba-escritorio (= 1.3.0)
+Filename: pool/main/valba-tareas_1.3.0_all.deb
+Size: 16050
+MD5sum: 33951828e2a92b0a957ced3171cc8ae4
+SHA1: 758dc2b53e925fda40486d48dfcc58f67fb6679a
+SHA256: 788c88b1aff8bf496b785d4f382d43a2e1f8684b989fd33b7c0f6739a7be4330
+SHA512: 1bd597a15ac52eb98145ec50d1928e11d2c374c46513111e884bc691bb05d51207fb6066514184724d4f10f9d493978934331b515999bfc9311270cb821201eb
 Description: Administrador de tareas VALBA: procesos, finalizar tareas y liberar memoria
  Parte de VALBA OS, la distro ligera de Alfredo.
 
@@ -1825,6 +2022,22 @@ SHA512: 5e1e172361afcddaa8d6dec6c66326ca34529952e809a20d6e6ff8ed41d272a89170b36a
 Description: Temas VALBA: un tema distinto para cada apartado
  Parte de VALBA OS, la distro ligera de Alfredo.
 
+Package: valba-temas
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, valba-escritorio (= 1.3.0)
+Filename: pool/main/valba-temas_1.3.0_all.deb
+Size: 5792
+MD5sum: 8e71d9f99a702b8e821ab9c5f214bd3d
+SHA1: b725631fd82163be2a7530f0bbaf5caa15103fc1
+SHA256: ccd4394af38a414227f27b3ba25a537ff87f04ad3077591fc0ffe4e085ae856f
+SHA512: 227e534f5997807057841570e864950a0f7e599fc05b17b6f7ad745bd85417847b9f42478e9ebcc8539f967396323ea6dda95279d8f337a5c266cd4386e81e36
+Description: Temas VALBA: un tema distinto para cada apartado
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
 Package: valba-usuarios
 Architecture: all
 Version: 1.1.0
@@ -1854,6 +2067,22 @@ MD5sum: 0927092b44200900cb574b49880bd06c
 SHA1: 750462704688fc6e22aada811626318c51cce78d
 SHA256: 572c0bb1fd9fe5995a18d532bf389c838547c2a7f9a5257a962b6df4faf09fd2
 SHA512: a73c79e982362ff92f6884ae432ebeb42de98fff4560bef815db5f376b12bf2738d2b5a371527086313d1b10ce728e485d3d89940c12420ec6ee6df2c2af1e26
+Description: Usuarios VALBA: control de usuarios con foto de perfil, nombre, contraseña y tipo de cuenta
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
+Package: valba-usuarios
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, valba-escritorio
+Filename: pool/main/valba-usuarios_1.3.0_all.deb
+Size: 10086
+MD5sum: 3886ea1f653d1bbe7a4e258b90c80a6c
+SHA1: 0198ca4be9ee546f482c624c49cf732f2063584d
+SHA256: 88a389f6642fa753a045ee3f25ce38a6999ad855bc579747b056362de6d95ad3
+SHA512: 6e46f52e69e8dc407ece2b22ca37f2c7dc211ab90e44729a99e1dc677c6eb96aab3bf344c6e3f433b1eef0c2aab42c3ede0ea034fc1fe295b4484b4546d7afa7
 Description: Usuarios VALBA: control de usuarios con foto de perfil, nombre, contraseña y tipo de cuenta
  Parte de VALBA OS, la distro ligera de Alfredo.
 
@@ -1935,5 +2164,37 @@ SHA1: d117d8bdf5f6a800bd6d82c871207879834e77f7
 SHA256: c18d3a3f0ae996e378e26675d240bce9cc5495181b2ee3864066d5a0c22d65f3
 SHA512: 471b390f34091ce939d52eda784851fc7afe74b8303ae66e8dfe6c741d324a04c00fcac040df20e0a96e5e4869a2bd3b3667309d9429e593c9e8d571429d49e1
 Description: Wi-Fi VALBA OS
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
+Package: valba-wifi
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, valba-escritorio
+Filename: pool/main/valba-wifi_1.3.0_all.deb
+Size: 8390
+MD5sum: 84641535c26c93a246e435dca4dd1177
+SHA1: a1c4804922bfe94e26686106471d640421d037eb
+SHA256: fce98a21473e368fa7b76eb57580c2521725b9553e938f625c8bdfc7a49ab583
+SHA512: ab6667e5040d8d26cca8c4899ca034b93aa1b8a5406d6d9218065a49392320c0c5341d66dea6a8c03fdb5df1a4011758a8d748c4de7b1246d87c7b3eb037c440
+Description: Wi-Fi VALBA OS
+ Parte de VALBA OS, la distro ligera de Alfredo.
+
+Package: zumbido
+Architecture: all
+Version: 1.3.0
+Priority: optional
+Section: x11
+Maintainer: VALBA OS <valba-os@valbagames.local>
+Depends: valba-escritorio
+Filename: pool/main/zumbido_1.3.0_all.deb
+Size: 789978
+MD5sum: 8368251f5017566edd29ae86dbd6176d
+SHA1: 08f73fb75ef5ec36e07bfdd34a58660da1c79c17
+SHA256: f19a4cc2d80a6bc1f25238034de59a83314c5d5bd18220993b72ee223d098afb
+SHA512: 66715282393fefa6c0ed0ff64717216b55970becf4bb732cacbbf1facc59699e4a661b72d86d673d542793cf4e799a5291be8388a874caae1db0a16174b8998c
+Description: Zumbido: mensajero clásico ligero para Telegram y WhatsApp
  Parte de VALBA OS, la distro ligera de Alfredo.
 
