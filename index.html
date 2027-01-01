@@ -11,7 +11,7 @@
 <style>
 :root{--ink:#1a2b3c;--muted:#5b6b7a;--blue:#0b5ed7;--blue-d:#0a4db3;--line:#e3e8ee;--soft:#f5f7fa;--radius:14px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-anchor:none}
 a{color:var(--blue)}
 .topbar{background:#10243a;color:#c9d8e8;font-size:.85rem}
 .topbar a{color:#e8f1fa;text-decoration:none}.topbar a:hover{text-decoration:underline}
@@ -183,7 +183,7 @@ footer a:hover{color:#fff;text-decoration:underline}
 .thumbs button:focus-visible{outline:3px solid #7db3f2;outline-offset:2px}
 @media(max-width:767px){
  #galeriaValba .carousel-item img{height:300px}
- #galeriaValba .carousel-caption{position:static;background:#0d1f33;padding:1rem 1.1rem 2.4rem}
+ #galeriaValba .carousel-caption{position:static;background:#0d1f33;padding:1rem 1.1rem 2.4rem;min-height:9.5rem}
  #galeriaValba .carousel-control-prev,#galeriaValba .carousel-control-next{width:44px;align-items:flex-start;padding-top:130px}
  .thumbs button{flex-basis:92px}.thumbs button img{height:52px}
 }
@@ -251,10 +251,10 @@ footer a:hover{color:#fff;text-decoration:underline}
     </div>
   </div>
   <div class="desktop-wrap">
-    <div class="hero-card left"><img src="assets/orfeo.jpg" alt="Orfeo en VALBA OS"><div class="cap"><b>Orfeo 0.5.0</b>Música y YouTube solo audio, ~39 MB de RAM.</div></div>
-    <div class="hero-card right"><img src="assets/prisma.jpg" alt="Prisma en VALBA OS"><div class="cap"><b>Prisma</b>Calculadora de 384 KB con historial.</div></div>
+    <div class="hero-card left"><img src="assets/orfeo.jpg" width="1180" height="787" alt="Orfeo en VALBA OS"><div class="cap"><b>Orfeo 0.5.0</b>Música y YouTube solo audio, ~39 MB de RAM.</div></div>
+    <div class="hero-card right"><img src="assets/prisma.jpg" width="540" height="804" alt="Prisma en VALBA OS"><div class="cap"><b>Prisma</b>Calculadora de 384 KB con historial.</div></div>
     <div class="desktop">
-      <img src="assets/fondo-valba.jpg" alt="Escritorio de VALBA OS con su fondo azul y la barra de programas">
+      <img src="assets/fondo-valba.jpg" width="1920" height="1080" alt="Escritorio de VALBA OS con su fondo azul y la barra de programas">
       <div class="panel"><span><i class="bi bi-star-fill"></i> VALBA OS</span><span>Alfredo</span></div>
       <div class="dock" aria-hidden="true">
         <span style="background:#0b5ed7"><i class="bi bi-folder-fill"></i></span>
@@ -387,34 +387,34 @@ sudo apt install orfeo lente prisma zumbido</pre>
       Toca una miniatura, usa las flechas o desliza en el teléfono.</p>
     </div>
     <div class="carousel-frame">
-      <div id="galeriaValba" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5200" data-bs-pause="hover" data-bs-touch="true" data-bs-keyboard="true">
+      <div id="galeriaValba" class="carousel slide" data-bs-interval="5200" data-bs-pause="hover" data-bs-touch="true" data-bs-keyboard="true">
         <div class="carousel-indicators"><button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="0" class="active" aria-label="Captura 1"></button><button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="1" class="" aria-label="Captura 2"></button><button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="2" class="" aria-label="Captura 3"></button><button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="3" class="" aria-label="Captura 4"></button><button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="4" class="" aria-label="Captura 5"></button><button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="5" class="" aria-label="Captura 6"></button><button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="6" class="" aria-label="Captura 7"></button></div>
-        <div class="carousel-inner"><div class="carousel-item active"><img src="assets/escritorio.jpg" alt="Menú de inicio en VALBA OS" loading="eager">
+        <div class="carousel-inner"><div class="carousel-item active"><img src="assets/escritorio.jpg" width="960" height="343" alt="Menú de inicio en VALBA OS" loading="eager">
       <div class="carousel-caption"><h3>Menú de inicio</h3><p>Tus programas fijados y todas las aplicaciones a un clic, con buscador arriba.</p></div></div>
-<div class="carousel-item"><img src="assets/orfeo.jpg" alt="Orfeo — YouTube solo audio en VALBA OS" loading="lazy">
+<div class="carousel-item"><img src="assets/orfeo.jpg" width="1180" height="787" alt="Orfeo — YouTube solo audio en VALBA OS" loading="lazy">
       <div class="carousel-caption"><h3>Orfeo — YouTube solo audio</h3><p>Escucha sin gastar datos en imagen: miniaturas, subtítulos CC y cola reordenable.</p></div></div>
-<div class="carousel-item"><img src="assets/store.jpg" alt="Valba Store en VALBA OS" loading="lazy">
+<div class="carousel-item"><img src="assets/store.jpg" width="1100" height="687" alt="Valba Store en VALBA OS" loading="lazy">
       <div class="carousel-caption"><h3>Valba Store</h3><p>172 fichas con el peso real de cada aplicación antes de instalarla.</p></div></div>
-<div class="carousel-item"><img src="assets/mi-valba.jpg" alt="Mi VALBA en VALBA OS" loading="lazy">
+<div class="carousel-item"><img src="assets/mi-valba.jpg" width="1020" height="660" alt="Mi VALBA en VALBA OS" loading="lazy">
       <div class="carousel-caption"><h3>Mi VALBA</h3><p>El explorador de archivos de la casa: pendrive, copiar, pegar y expulsar.</p></div></div>
-<div class="carousel-item"><img src="assets/lente.jpg" alt="Lente en VALBA OS" loading="lazy">
+<div class="carousel-item"><img src="assets/lente.jpg" width="981" height="643" alt="Lente en VALBA OS" loading="lazy">
       <div class="carousel-caption"><h3>Lente</h3><p>Visor de imágenes de 392 KB: abre la foto al instante, sin llenar la memoria.</p></div></div>
-<div class="carousel-item"><img src="assets/zumbido.jpg" alt="Zumbido en VALBA OS" loading="lazy">
+<div class="carousel-item"><img src="assets/zumbido.jpg" width="430" height="701" alt="Zumbido en VALBA OS" loading="lazy">
       <div class="carousel-caption"><h3>Zumbido</h3><p>Tus chats de Telegram en una ventana clara, con estados y zumbido.</p></div></div>
-<div class="carousel-item"><img src="assets/fondos.jpg" alt="Fondos en VALBA OS" loading="lazy">
+<div class="carousel-item"><img src="assets/fondos.jpg" width="960" height="343" alt="Fondos en VALBA OS" loading="lazy">
       <div class="carousel-caption"><h3>Fondos</h3><p>Galería de fondos con rotación cada 2 minutos, solo si tú quieres.</p></div></div>
 </div>
         <button class="carousel-control-prev" type="button" data-bs-target="#galeriaValba" data-bs-slide="prev" aria-label="Captura anterior"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
         <button class="carousel-control-next" type="button" data-bs-target="#galeriaValba" data-bs-slide="next" aria-label="Captura siguiente"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
       </div>
     </div>
-    <div class="thumbs" aria-label="Miniaturas de la galería"><button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="0" class="active" aria-label="Ver Menú de inicio"><img src="assets/escritorio.jpg" alt=""></button>
-<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="1" class="" aria-label="Ver Orfeo — YouTube solo audio"><img src="assets/orfeo.jpg" alt=""></button>
-<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="2" class="" aria-label="Ver Valba Store"><img src="assets/store.jpg" alt=""></button>
-<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="3" class="" aria-label="Ver Mi VALBA"><img src="assets/mi-valba.jpg" alt=""></button>
-<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="4" class="" aria-label="Ver Lente"><img src="assets/lente.jpg" alt=""></button>
-<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="5" class="" aria-label="Ver Zumbido"><img src="assets/zumbido.jpg" alt=""></button>
-<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="6" class="" aria-label="Ver Fondos"><img src="assets/fondos.jpg" alt=""></button>
+    <div class="thumbs" aria-label="Miniaturas de la galería"><button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="0" class="active" aria-label="Ver Menú de inicio"><img src="assets/escritorio.jpg" width="960" height="343" alt=""></button>
+<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="1" class="" aria-label="Ver Orfeo — YouTube solo audio"><img src="assets/orfeo.jpg" width="1180" height="787" alt=""></button>
+<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="2" class="" aria-label="Ver Valba Store"><img src="assets/store.jpg" width="1100" height="687" alt=""></button>
+<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="3" class="" aria-label="Ver Mi VALBA"><img src="assets/mi-valba.jpg" width="1020" height="660" alt=""></button>
+<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="4" class="" aria-label="Ver Lente"><img src="assets/lente.jpg" width="981" height="643" alt=""></button>
+<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="5" class="" aria-label="Ver Zumbido"><img src="assets/zumbido.jpg" width="430" height="701" alt=""></button>
+<button type="button" data-bs-target="#galeriaValba" data-bs-slide-to="6" class="" aria-label="Ver Fondos"><img src="assets/fondos.jpg" width="960" height="343" alt=""></button>
 </div>
     <p class="small mt-2 mb-0" style="color:#8fb0cf"><i class="bi bi-images"></i> 7 capturas reales · se pausa al pasar el ratón · flechas del teclado y deslizar en móvil</p>
   </div>
@@ -448,7 +448,7 @@ sudo apt install orfeo lente prisma zumbido</pre>
     <div class="col-lg-7"><figure class="shot mb-0">
       <div class="bar"><i class="dot" style="background:#e35d6a"></i><i class="dot" style="background:#e8b93e"></i><i class="dot" style="background:#3fae6a"></i><span>Orfeo — YouTube solo audio</span></div>
       <button type="button" data-bs-toggle="modal" data-bs-target="#visor" data-img="assets/orfeo.jpg" data-title="Orfeo">
-        <img src="assets/orfeo.jpg" alt="Orfeo mostrando resultados de YouTube solo audio y la cola de reproducción" loading="lazy"></button>
+        <img src="assets/orfeo.jpg" width="1180" height="787" alt="Orfeo mostrando resultados de YouTube solo audio y la cola de reproducción" loading="lazy"></button>
     </figure></div>
   </div></div></article>
 
@@ -456,7 +456,7 @@ sudo apt install orfeo lente prisma zumbido</pre>
     <div class="col-lg-7 order-lg-1"><figure class="shot mb-0">
       <div class="bar"><i class="dot" style="background:#e35d6a"></i><i class="dot" style="background:#e8b93e"></i><i class="dot" style="background:#3fae6a"></i><span>Lente</span></div>
       <button type="button" data-bs-toggle="modal" data-bs-target="#visor" data-img="assets/lente.jpg" data-title="Lente">
-        <img src="assets/lente.jpg" alt="Lente mostrando una imagen con sus controles de zoom" loading="lazy"></button>
+        <img src="assets/lente.jpg" width="981" height="643" alt="Lente mostrando una imagen con sus controles de zoom" loading="lazy"></button>
     </figure></div>
     <div class="col-lg-5 order-lg-2">
       <div class="app-icon" style="background:#0ca678"><i class="bi bi-image-fill"></i></div>
@@ -492,7 +492,7 @@ sudo apt install orfeo lente prisma zumbido</pre>
     <div class="col-lg-7"><figure class="shot mb-0">
       <div class="bar"><i class="dot" style="background:#e35d6a"></i><i class="dot" style="background:#e8b93e"></i><i class="dot" style="background:#3fae6a"></i><span>Prisma</span></div>
       <button type="button" data-bs-toggle="modal" data-bs-target="#visor" data-img="assets/prisma.jpg" data-title="Prisma">
-        <img src="assets/prisma.jpg" alt="Prisma, calculadora con resultado en vivo e historial" loading="lazy"></button>
+        <img src="assets/prisma.jpg" width="540" height="804" alt="Prisma, calculadora con resultado en vivo e historial" loading="lazy"></button>
     </figure></div>
   </div></div></article>
 
@@ -500,7 +500,7 @@ sudo apt install orfeo lente prisma zumbido</pre>
     <div class="col-lg-7 order-lg-1"><figure class="shot mb-0">
       <div class="bar"><i class="dot" style="background:#e35d6a"></i><i class="dot" style="background:#e8b93e"></i><i class="dot" style="background:#3fae6a"></i><span>Zumbido</span></div>
       <button type="button" data-bs-toggle="modal" data-bs-target="#visor" data-img="assets/zumbido.jpg" data-title="Zumbido">
-        <img src="assets/zumbido.jpg" alt="Zumbido, mensajero con lista de contactos y ventana de conversación" loading="lazy"></button>
+        <img src="assets/zumbido.jpg" width="430" height="701" alt="Zumbido, mensajero con lista de contactos y ventana de conversación" loading="lazy"></button>
     </figure></div>
     <div class="col-lg-5 order-lg-2">
       <div class="app-icon" style="background:#1971c2"><i class="bi bi-chat-dots-fill"></i></div>
@@ -561,36 +561,36 @@ sudo apt install orfeo lente prisma zumbido</pre>
           <li><i class="bi bi-check-circle-fill text-success"></i> Star of Valdorian gratis, instalable</li>
         </ul>
       </div>
-      <div class="col-lg-7"><img src="assets/store.jpg" alt="Valba Store mostrando su catálogo de aplicaciones" class="w-100 d-block" loading="lazy"></div>
+      <div class="col-lg-7"><img src="assets/store.jpg" width="1100" height="687" alt="Valba Store mostrando su catálogo de aplicaciones" class="w-100 d-block" loading="lazy"></div>
     </div></div>
 
     <div class="row g-4">
       <div class="col-md-6 col-lg-3"><div class="mini">
-        <img src="assets/escritorio.jpg" alt="Menú de inicio de VALBA OS" loading="lazy">
+        <img src="assets/escritorio.jpg" width="960" height="343" alt="Menú de inicio de VALBA OS" loading="lazy">
         <div class="body"><h4>Menú «Mis aplicaciones»</h4>
         <p>Tus programas propios agrupados primero, con buscador y todas las aplicaciones a un clic.</p></div></div></div>
       <div class="col-md-6 col-lg-3"><div class="mini">
-        <img src="assets/mi-valba.jpg" alt="Mi VALBA, el explorador de archivos" loading="lazy">
+        <img src="assets/mi-valba.jpg" width="1020" height="660" alt="Mi VALBA, el explorador de archivos" loading="lazy">
         <div class="body"><h4>Mi VALBA</h4>
         <p>El explorador de archivos de la casa: pendrive, copiar, pegar y expulsar sin sorpresas.</p></div></div></div>
       <div class="col-md-6 col-lg-3"><div class="mini">
-        <img src="assets/sound.jpg" alt="Valba Sound, control de audio" loading="lazy">
+        <img src="assets/sound.jpg" width="960" height="343" alt="Valba Sound, control de audio" loading="lazy">
         <div class="body"><h4>Valba Sound</h4>
         <p>Volumen claro desde la barra y audio profesional con JACK que arranca solo al iniciar.</p></div></div></div>
       <div class="col-md-6 col-lg-3"><div class="mini">
-        <img src="assets/fondos.jpg" alt="Panel de fondos de VALBA OS" loading="lazy">
+        <img src="assets/fondos.jpg" width="960" height="343" alt="Panel de fondos de VALBA OS" loading="lazy">
         <div class="body"><h4>Fondos</h4>
         <p>Galería de fondos con rotación cada 2 minutos, si tú quieres. Interruptor para apagarla.</p></div></div></div>
       <div class="col-md-6 col-lg-3"><div class="mini">
-        <img src="assets/captura.jpg" alt="Captura de pantalla en VALBA OS" loading="lazy">
+        <img src="assets/captura.jpg" width="960" height="343" alt="Captura de pantalla en VALBA OS" loading="lazy">
         <div class="body"><h4>Captura</h4>
         <p>Captura de pantalla integrada, rápida y sin programas pesados de por medio.</p></div></div></div>
       <div class="col-md-6 col-lg-3"><div class="mini">
-        <img src="assets/wifi.jpg" alt="Wi-Fi y red en VALBA OS" loading="lazy">
+        <img src="assets/wifi.jpg" width="960" height="343" alt="Wi-Fi y red en VALBA OS" loading="lazy">
         <div class="body"><h4>Wi-Fi y red</h4>
         <p>Controladores para cualquier computadora: sonido, vídeo, Wi-Fi y USB desde el inicio.</p></div></div></div>
       <div class="col-md-6 col-lg-3"><div class="mini">
-        <img src="assets/configuracion.jpg" alt="Configuración de VALBA OS" loading="lazy">
+        <img src="assets/configuracion.jpg" width="960" height="343" alt="Configuración de VALBA OS" loading="lazy">
         <div class="body"><h4>Configuración</h4>
         <p>Todo se reajusta según la resolución de tu monitor, en tu PC y en la instalación.</p></div></div></div>
       <div class="col-md-6 col-lg-3"><div class="mini">
@@ -660,7 +660,7 @@ sudo apt install orfeo lente prisma zumbido</pre>
     </div></div>
 
     <div class="game mt-5"><div class="row g-0 align-items-center">
-      <div class="col-lg-7"><img src="assets/star.jpg" alt="Star of Valdorian, juego de cartas de VALBA GAMES" loading="lazy"></div>
+      <div class="col-lg-7"><img src="assets/star.jpg" width="1100" height="523" alt="Star of Valdorian, juego de cartas de VALBA GAMES" loading="lazy"></div>
       <div class="col-lg-5 p-4 p-lg-5">
         <span class="kicker" style="font-size:.8rem;font-weight:750;letter-spacing:.22em;text-transform:uppercase;color:#9a5a12">VALBA GAMES</span>
         <h3 style="font-size:1.9rem;font-weight:800;margin:.5rem 0 .7rem">Star of Valdorian</h3>
@@ -754,16 +754,43 @@ document.querySelectorAll('#menu .nav-link').forEach(function(a){
   });
 });
 
-// Carrusel: sincronizar miniaturas y pausar fuera de pantalla
+// Carrusel: sincronizar miniaturas y pausar fuera de pantalla.
+// Nunca usar scrollIntoView aquí: arrastraba toda la página hacia la
+// galería cada vez que cambiaba la captura, aunque el visitante
+// estuviera leyendo el final de la landing.
 (function(){
   var car=document.getElementById('galeriaValba'); if(!car) return;
+  var wrap=document.querySelector('.thumbs');
   var thumbs=document.querySelectorAll('.thumbs button');
   car.addEventListener('slid.bs.carousel',function(e){
     thumbs.forEach(function(t,i){t.classList.toggle('active',i===e.to);});
-    var act=thumbs[e.to]; if(act) act.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+    var act=thumbs[e.to];
+    if(act&&wrap){
+      // Desplazar solo la tira de miniaturas en horizontal, jamás la página.
+      var left=act.getBoundingClientRect().left-wrap.getBoundingClientRect().left
+        +wrap.scrollLeft-(wrap.clientWidth-act.clientWidth)/2;
+      wrap.scrollTo({left:left,behavior:'smooth'});
+    }
   });
-  var inst=bootstrap.Carousel.getOrCreateInstance(car);
-  new IntersectionObserver(function(en){ en.forEach(function(x){ x.isIntersecting?inst.cycle():inst.pause(); }); },{threshold:.25}).observe(car);
+  // ride:false a propósito: con ride activo, Bootstrap reanuda el
+  // avance automático al terminar cada transición aunque la galería
+  // ya no se vea, y eso movía la página desde el final.
+  var inst=bootstrap.Carousel.getOrCreateInstance(car,
+    {interval:5200,pause:false,touch:true,keyboard:true,ride:false});
+  var visible=false;
+  function actualizar(){
+    (visible&&!document.hidden)?inst.cycle():inst.pause();
+  }
+  // Avanza solo cuando la galería se ve de verdad en pantalla.
+  new IntersectionObserver(function(en){
+    en.forEach(function(x){
+      visible=x.isIntersecting&&x.intersectionRatio>=.25;
+      actualizar();
+    });
+  },{threshold:[0,.25]}).observe(car);
+  car.addEventListener('mouseenter',function(){inst.pause();});
+  car.addEventListener('mouseleave',actualizar);
+  document.addEventListener('visibilitychange',actualizar);
 })();
 // Aparición suave al bajar (sin movimiento si el usuario lo reduce)
 (function(){
